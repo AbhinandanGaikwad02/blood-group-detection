@@ -1,0 +1,24 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.ipynb_checkpoints/
+
+# Large model files
+Model.pth
+fingerprint_blood_group_model.pkl
+
+# Dataset and test images
+dataset_blood_group/
+Test Images/
+
+# Database file
+users
+
+# VS Code settings
+.vscode/
